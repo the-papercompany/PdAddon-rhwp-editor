@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+  <defs>
+    <mask id="doc-cutout-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+      <rect width="24" height="24" fill="white" />
+      <path d="M16 3.5a1.5 1.5 0 0 1 3 0v10Q19 14.1 18.7 14.7L17.85 16.4Q17.5 17.1 17.15 16.4L16.3 14.7Q16 14.1 16 13.5Z" fill="black" stroke="black" stroke-width="1.5" stroke-linejoin="round" transform="translate(0.5 3.4) rotate(34 17.5 10)" />
+    </mask>
+  </defs>
+
+  <path d="M4 23a3 3 0 0 1-3-3V4a3 3 0 0 1 3-3h8a3.4 3.4 0 0 1 2.404.996l3.6 3.6A3.4 3.4 0 0 1 19 8v12a3 3 0 0 1-3 3z" fill="#1A365D" mask="url(#doc-cutout-mask)" />
+
+  <g stroke="#FFFFFF" stroke-width="2.1">
+    <path d="M7.5 6.5v3.5" />
+    <path d="M3.5 10h8" />
+    <circle cx="7.5" cy="15.8" r="2.8" />
+  </g>
+
+  <path d="M16 3.5a1.5 1.5 0 0 1 3 0v10Q19 14.1 18.7 14.7L17.85 16.4Q17.5 17.1 17.15 16.4L16.3 14.7Q16 14.1 16 13.5Z" fill="#B95A14" transform="translate(0.5 3.4) rotate(34 17.5 10)" />
+</svg>

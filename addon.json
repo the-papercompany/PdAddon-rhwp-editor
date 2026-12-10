@@ -1,0 +1,28 @@
+{
+  "id": "rhwp_editor",
+  "name": "한글문서 에디터",
+  "version": "0.1.0",
+  "description": "페이퍼다나 앱에서 한컴오피스 한글 문서(.hwp, .hwpx)를 편집합니다.",
+  "categories": ["editing", "reading"],
+  "icon": { "light": "icon-light.svg", "dark": "icon-dark.svg" },
+  "author": "페이퍼컴퍼니",
+  "license": "MIT",
+  "repository": "https://github.com/the-papercompany/PdAddon-rhwp-editor",
+  "api_version": 1,
+  "entries": {
+    "right_rail": {
+      "icon": { "light": "icon-light.svg", "dark": "icon-dark.svg" },
+      "label": "한글문서 에디터"
+    },
+    "workspace_page": {
+      "icon": { "light": "icon-light.svg", "dark": "icon-dark.svg" },
+      "label": "한글문서 에디터",
+      "layout": "canvas",
+      "toolbar_mode": "docked",
+      "launch_mode": "inspector_expand",
+      "toolbar": true,
+      "singleton": true
+    }
+  },
+  "has_settings": true
+}

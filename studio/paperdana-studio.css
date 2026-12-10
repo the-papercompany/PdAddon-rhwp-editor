@@ -1,0 +1,11 @@
+/* Paperdana 한글문서 에디터 확장 스타일: 가로·세로 눈금자 ON/OFF */
+html[data-pd-rulers="off"] #editor-area {
+  grid-template-rows: 0 minmax(0, 1fr) !important;
+  grid-template-columns: 0 minmax(0, 1fr) auto auto !important;
+}
+
+html[data-pd-rulers="off"] #ruler-corner,
+html[data-pd-rulers="off"] #h-ruler,
+html[data-pd-rulers="off"] #v-ruler {
+  display: none !important;
+}
